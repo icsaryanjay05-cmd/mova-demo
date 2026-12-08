@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#212b35">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="MOVA — movement everyday. Elevated essentials, technical activewear and everyday pieces designed to move with you.">
+  <title>MOVA — Movement Everyday | Urban Activewear</title>
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="catalog-published.js" defer></script>
+  <script src="catalog.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Local SVG icon library: no icon-font dependency -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 5 5"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 8h16l-1.3 13H5.3L4 8Z"/><path d="M8.5 9V6a3.5 3.5 0 0 1 7 0v3"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.6 8.8c0 4.2-8.6 10.3-8.6 10.3S3.4 13 3.4 8.8a4.7 4.7 0 0 1 8.6-2.5 4.7 4.7 0 0 1 8.6 2.5Z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7.8" r="4"/><path d="M4.5 21c0-4.5 3.2-7.1 7.5-7.1s7.5 2.6 7.5 7.1"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 5h12v12H2zM14 9h4l4 4v4h-8"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 8 4v5c0 5.5-3.2 8.9-8 11-4.8-2.1-8-5.5-8-11V6l8-4Z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.4 6.6M20 4v7h-7"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+  </svg>
+
+  <div class="announcement"><span>THE URBAN ACTIVE COLLECTION IS HERE</span><span class="announcement-dot" aria-hidden="true"></span><span>PROPOSED FREE SHIPPING ABOVE 60 KWD</span><a href="#shop">DISCOVER THE DROP <span aria-hidden="true">↗</span></a></div>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner page-shell">
+      <button class="icon-btn mobile-menu-trigger" id="mobileMenuBtn" aria-label="Open menu" aria-controls="mobileNav" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+      <a href="#home" class="brand" aria-label="MOVA home"><img src="assets/brand/mova-wordmark-dark.png" alt="MOVA"></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#shop" data-nav-filter="all">SHOP ALL</a>
+        <a href="#shop" data-nav-filter="men">MEN</a>
+        <a href="#shop" data-nav-filter="women">WOMEN</a>
+        <a href="#about">OUR STORY</a>
+        <a href="admin.html" class="admin-nav-link">ADMIN DEMO ↗</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search products" title="Search"><svg><use href="#i-search"/></svg></button>
+        <button class="icon-btn favorites-trigger" id="favoritesBtn" aria-label="Show wishlist" title="Wishlist"><svg><use href="#i-heart"/></svg><span class="action-count" id="wishlistCount" hidden>0</span></button>
+        <button class="icon-btn cart-trigger" id="cartBtn" aria-label="Open shopping bag" title="Shopping bag"><svg><use href="#i-bag"/></svg><span class="action-count" id="cartCount">0</span></button>
+      </div>
+    </div>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#shop" data-nav-filter="all">SHOP ALL</a><a href="#shop" data-nav-filter="men">MEN</a><a href="#shop" data-nav-filter="women">WOMEN</a><a href="#about">OUR STORY</a><a href="admin.html">ADMIN DEMO ↗</a>
+    </nav>
+  </header>
+
+  <div class="demo-strip" role="note"><strong>CLIENT PREVIEW</strong><span>Interactive MOVA store demo. Sample products and prices. Demo orders and catalog edits stay in this browser only. No real payments or customer data.</span><a class="demo-admin-link" href="admin.html">OPEN ADMIN DASHBOARD ↗</a></div>
+  <main>
+    <section id="home" class="hero" aria-labelledby="heroTitle">
+      <div class="hero-inner page-shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> MOVEMENT EVERYDAY / EST. 2026</p>
+          <h1 id="heroTitle">FOR THE<br><em>WAY</em> YOU<br>MOVE<span class="hero-period">.</span></h1>
+          <p class="hero-subtitle">Performance in every detail. Confidence in every movement. Introducing everyday essentials made for wherever life takes you.</p>
+          <div class="hero-ctas"><a class="btn btn-dark" href="#shop">SHOP THE COLLECTION <svg><use href="#i-arrow-up-right"/></svg></a><a class="text-link" href="#about">THE MOVA STORY <span>↗</span></a></div>
+          <div class="hero-proof"><span class="proof-emphasis">01 / 03</span><span class="hero-proof-line"></span><span>BUILT FOR THE EVERYDAY ATHLETE</span></div>
+        </div>
+        <div class="hero-art" aria-label="MOVA apparel collection illustration">
+          <div class="hero-art-background"></div><div class="hero-art-ring ring-one"></div><div class="hero-art-ring ring-two"></div>
+          <span class="hero-art-caption top">URBAN ACTIVE<br>COLLECTION  /  26</span>
+          <div class="hero-art-image-primary"><img src="assets/products/everyday-hoodie.svg" alt="MOVA everyday hoodie in stone"></div>
+          <div class="hero-art-image-secondary"><img src="assets/products/aero-shorts.svg" alt="MOVA aero shorts in midnight navy"></div>
+          <div class="hero-art-float">THE NEW<br>STANDARD<span>↗</span></div>
+          <span class="hero-art-caption bottom">DESIGNED TO MOVE<br>WITH YOU, ALWAYS.</span>
+          <div class="art-side-label">M / 01 — MOTION IS EVERYTHING</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="MOVA values"><div class="marquee-track"><span>MOVEMENT EVERYDAY</span><i>✳</i><span>COMFORT WITHOUT COMPROMISE</span><i>✳</i><span>BUILT FOR WHAT'S NEXT</span><i>✳</i><span>MOVEMENT EVERYDAY</span><i>✳</i><span>COMFORT WITHOUT COMPROMISE</span><i>✳</i><span>BUILT FOR WHAT'S NEXT</span><i>✳</i></div></div>
+
+    <section class="category-section section-space page-shell" aria-labelledby="categoryTitle">
+      <div class="section-heading"><div><p class="eyebrow muted">FIND YOUR FIT / 01</p><h2 id="categoryTitle">MOVE YOUR WAY<span class="heading-dot">.</span></h2></div><p>Wherever your day takes you,<br>there's a MOVA piece for it.</p></div>
+      <div class="category-grid">
+        <a href="#shop" class="category-card category-men" data-nav-filter="men"><span class="category-label">01 / THE MEN'S EDIT</span><img src="assets/products/motion-tee.svg" alt="MOVA men's motion tee" loading="lazy"><div class="category-bottom"><div><strong>FOR HIM</strong><small>EVERYDAY PERFORMANCE</small></div><span class="round-arrow">↗</span></div></a>
+        <a href="#shop" class="category-card category-women" data-nav-filter="women"><span class="category-label">02 / THE WOMEN'S EDIT</span><img src="assets/products/studio-leggings.svg" alt="MOVA women's studio leggings" loading="lazy"><div class="category-bottom"><div><strong>FOR HER</strong><small>MADE TO MOVE FREELY</small></div><span class="round-arrow">↗</span></div></a>
+        <a href="#shop" class="category-card category-everyday" data-nav-filter="unisex"><span class="category-label">03 / THE EVERYDAY EDIT</span><img src="assets/products/everyday-hoodie.svg" alt="MOVA everyday hoodie" loading="lazy"><div class="category-bottom"><div><strong>EVERYDAY</strong><small>ALL-DAY ESSENTIALS</small></div><span class="round-arrow">↗</span></div></a>
+      </div>
+    </section>
+
+    <section class="shop-section section-space" id="shop" aria-labelledby="shopTitle">
+      <div class="page-shell">
+        <div class="section-heading shop-heading"><div><p class="eyebrow muted">THE MOVA LINEUP / 02</p><h2 id="shopTitle">THE GOOD STUFF<span class="heading-dot">.</span></h2></div><p>Designed for movement.<br>Styled for everywhere.</p></div>
+        <div class="shop-toolbar"><div class="filter-pills" aria-label="Product category filters" id="categoryFilters"><button class="filter-pill active" data-filter="all" aria-pressed="true">ALL PIECES</button><button class="filter-pill" data-filter="men" aria-pressed="false">MEN</button><button class="filter-pill" data-filter="women" aria-pressed="false">WOMEN</button><button class="filter-pill" data-filter="unisex" aria-pressed="false">UNISEX</button></div><div class="shop-controls"><label class="filter-select-label">SIZE <select id="sizeFilter" aria-label="Filter by size"><option value="all">ALL SIZES</option><option value="XS">XS</option><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option></select></label><label class="filter-select-label">SORT <select id="sortSelect" aria-label="Sort products"><option value="featured">FEATURED</option><option value="price-asc">PRICE: LOW TO HIGH</option><option value="price-desc">PRICE: HIGH TO LOW</option><option value="newest">NEW ARRIVALS</option><option value="name">NAME: A–Z</option></select></label></div></div>
+        <div id="productGrid" class="product-grid" aria-live="polite"></div>
+        <div id="noResults" class="no-results" hidden><h3>No pieces found.</h3><p>Try another category or size.</p><button class="btn btn-outline" id="clearFilters">CLEAR FILTERS <svg><use href="#i-refresh"/></svg></button></div>
+        <div class="product-count" id="productCount"></div>
+      </div>
+    </section>
+
+    <section class="campaign" aria-labelledby="campaignTitle"><div class="campaign-inner page-shell"><div class="campaign-copy"><p class="eyebrow light">THE MOVA PHILOSOPHY / 03</p><h2 id="campaignTitle">NOT JUST<br>WHAT YOU<br>WEAR.<br><em>HOW YOU</em><br>MOVE<span>.</span></h2><p>From early miles to late nights. One collection for every version of you.</p><a href="#shop" class="btn btn-light">EXPLORE MOVA <svg><use href="#i-arrow-up-right"/></svg></a></div><div class="campaign-visual"><div class="campaign-visual-frame"><img src="assets/products/windbreaker.svg" alt="MOVA urban windbreaker" loading="lazy"></div><span class="campaign-stamp">MOVE<br>DIFFERENT<br>↗</span><span class="campaign-caption">URBAN ACTIVE / CAPSULE 001</span></div></div></section>
+
+    <section class="values-section section-space page-shell" aria-labelledby="valuesTitle"><p class="eyebrow muted">WHY MOVA / 04</p><h2 class="values-title" id="valuesTitle">GOOD GEAR. GOOD ENERGY.</h2><div class="values-grid"><div class="value-item"><div class="value-number">01</div><svg><use href="#i-shield"/></svg><h3>MADE TO LAST</h3><p>Thoughtfully designed everyday essentials that earn their spot in your rotation.</p></div><div class="value-item"><div class="value-number">02</div><svg><use href="#i-refresh"/></svg><h3>MOVE FREELY</h3><p>Comfort-first fits, made to keep up with workouts, weekends and everything between.</p></div><div class="value-item"><div class="value-number">03</div><svg><use href="#i-truck"/></svg><h3>DELIVERY CONCEPT</h3><p>Concept: local Kuwait delivery, with free delivery over 60 KWD. Terms to be finalized.</p></div></div></section>
+
+    <section class="about-section" id="about" aria-labelledby="aboutTitle"><div class="about-inner page-shell"><div class="about-monogram" aria-hidden="true">M<span>↗</span></div><div class="about-copy"><p class="eyebrow light">OUR STORY / 05</p><h2 id="aboutTitle">MOVA IS<br>A MINDSET<span>.</span></h2><p>Movement doesn't start or stop at the gym. It's in the ordinary moments, the daily rituals and the decision to keep showing up. MOVA makes uncomplicated, versatile pieces for the life you move through.</p><p class="signature">MOVEMENT EVERYDAY.</p></div></div></section>
+
+    <section class="newsletter-section" aria-labelledby="newsletterTitle"><div class="newsletter-inner page-shell"><div><p class="eyebrow muted">STAY IN MOTION</p><h2 id="newsletterTitle">GOOD THINGS<br>ARE MOVING<span>.</span></h2><p>Preview the newsletter signup design. No addresses are collected in this demo.</p></div><form id="newsletterForm" class="newsletter-form"><label for="newsletterEmail">YOUR EMAIL ADDRESS</label><div class="newsletter-field"><input type="email" id="newsletterEmail" placeholder="you@example.com" required autocomplete="email"><button aria-label="Subscribe" type="submit"><svg><use href="#i-arrow-right"/></svg></button></div><p id="newsletterMessage" class="form-message" aria-live="polite">Demo only — no email address is saved or sent.</p></form></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="page-shell"><div class="footer-main"><div class="footer-brand"><img src="assets/brand/mova-wordmark-light.png" alt="MOVA"><p>MADE FOR THE WAY YOU MOVE.</p><div class="footer-social"><span aria-label="MOVA activewear"><svg><use href="#i-mail"/></svg></span></div></div><div class="footer-col"><h3>EXPLORE</h3><a href="#shop" data-nav-filter="all">Shop all</a><a href="#shop" data-nav-filter="men">Men</a><a href="#shop" data-nav-filter="women">Women</a><a href="#about">Our story</a></div><div class="footer-col"><h3>DEMO TOOLS</h3><a href="admin.html">Admin dashboard ↗</a><h3 style="margin-top:20px">HELP</h3><button class="footer-text-btn" data-info="size">Size guide</button><button class="footer-text-btn" data-info="shipping">Shipping & returns</button><button class="footer-text-btn" data-info="faq">FAQ</button><span>Contact information to be added</span></div><div class="footer-col footer-col-news"><h3>THE MOVA WAY</h3><p>Never stop moving.<br>Never stop becoming.</p><span>MOVEMENT EVERYDAY®</span></div></div><div class="footer-bottom"><span>© <span id="year"></span> MOVA. ALL RIGHTS RESERVED.</span><span>BUILT FOR MOVEMENT / MADE FOR EVERYDAY</span><span>MOVA CLIENT DEMO · SAMPLE PRICES IN KWD</span></div></div></footer>
+
+  <!-- Dark overlay shared by the drawers and dialogs -->
+  <div class="screen-scrim" id="screenScrim" hidden></div>
+
+  <aside class="side-drawer cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartHeading" hidden><div class="drawer-header"><div><p class="eyebrow muted">YOUR SELECTION</p><h2 id="cartHeading">YOUR BAG <span id="bagTitleCount">(0)</span></h2></div><button class="icon-btn" data-close aria-label="Close shopping bag"><svg><use href="#i-x"/></svg></button></div><div class="shipping-meter" id="shippingMeter"></div><div class="drawer-content" id="cartItems"></div><div class="drawer-footer" id="cartFooter"></div></aside>
+
+  <aside class="side-drawer wishlist-drawer" id="wishlistDrawer" role="dialog" aria-modal="true" aria-labelledby="wishlistHeading" hidden><div class="drawer-header"><div><p class="eyebrow muted">SAVED FOR LATER</p><h2 id="wishlistHeading">YOUR WISHLIST</h2></div><button class="icon-btn" data-close aria-label="Close wishlist"><svg><use href="#i-x"/></svg></button></div><div class="drawer-content" id="wishlistItems"></div></aside>
+
+  <div class="modal-wrapper" id="productModal" role="dialog" aria-modal="true" aria-labelledby="productModalName" hidden><button class="modal-close icon-btn" data-close aria-label="Close product details"><svg><use href="#i-x"/></svg></button><div id="productModalContent"></div></div>
+
+  <div class="modal-wrapper search-modal" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchHeading" hidden><div class="search-modal-inner"><div class="search-head"><h2 id="searchHeading">WHAT ARE YOU LOOKING FOR?</h2><button class="icon-btn" data-close aria-label="Close search"><svg><use href="#i-x"/></svg></button></div><label class="search-field"><svg><use href="#i-search"/></svg><input id="searchInput" type="search" placeholder="Search tees, leggings, shorts…" autocomplete="off" aria-label="Search products"></label><div id="searchResults" class="search-results"></div></div></div>
+
+  <div class="modal-wrapper checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" hidden><div class="checkout-top"><div><p class="eyebrow muted">MOVA ORDER REQUEST</p><h2 id="checkoutTitle">COMPLETE YOUR ORDER</h2></div><button class="icon-btn" data-close aria-label="Close checkout"><svg><use href="#i-x"/></svg></button></div><div id="checkoutContent"></div></div>
+
+  <div class="modal-wrapper info-modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoTitle" hidden><div class="info-inner"><button class="icon-btn info-close" data-close aria-label="Close information"><svg><use href="#i-x"/></svg></button><p class="eyebrow muted">MOVA / GOOD TO KNOW</p><h2 id="infoTitle"></h2><div id="infoContent"></div></div></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

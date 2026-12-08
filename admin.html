@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#212b35"><meta name="robots" content="noindex,nofollow">
+<title>MOVA Studio — Public Admin Demo</title>
+<link rel="icon" href="assets/brand/favicon.svg"><link rel="stylesheet" href="admin.css">
+<script defer src="catalog-published.js"></script><script defer src="catalog.js"></script><script defer src="admin.js"></script>
+</head>
+<body>
+<div class="demo-banner"><strong>CLIENT PRESENTATION / PUBLIC DEMO</strong><span>This admin preview has no login or shared database. Changes and sample orders stay in this browser only. Do not enter real customer data.</span><a href="index.html">VIEW STORE ↗</a></div>
+<div class="admin-layout">
+<aside class="sidebar">
+ <a class="side-logo" href="index.html" aria-label="MOVA storefront"><img src="assets/brand/mova-wordmark-light.png" alt="MOVA"></a>
+ <p class="side-kicker">THE MOVA STUDIO <span> / DEMO</span></p>
+ <div class="side-section">WORKSPACE</div>
+ <nav aria-label="Dashboard navigation" class="side-nav">
+  <button type="button" class="nav-btn active" data-tab="overview" aria-current="page"><span>▦</span> Overview <small>01</small></button>
+  <button type="button" class="nav-btn" data-tab="products"><span>▤</span> Products <small>02</small></button>
+  <button type="button" class="nav-btn" data-tab="orders"><span>☷</span> Demo orders <small>03</small></button>
+  <button type="button" class="nav-btn" data-tab="settings"><span>⚙</span> Demo settings <small>04</small></button>
+ </nav>
+ <div class="side-bottom"><div class="side-pill">● BROWSER-LOCAL DEMO</div><p>URBAN ACTIVE / COLLECTION 001<br>MOVE EVERY DAY. EVERY WAY.</p><a href="index.html">← BACK TO STOREFRONT</a></div>
+</aside>
+<div class="workspace">
+ <header class="topbar"><div class="top-title"><span class="top-mark">M/</span><span>STUDIO MANAGER</span><span class="top-divider">/</span><span>CLIENT PREVIEW</span></div><div class="top-actions"><span class="today" id="todayLabel"></span><a href="index.html" class="view-store">VISIT STOREFRONT ↗</a></div></header>
+ <main class="main-content">
+  <div id="notice" role="status" aria-live="polite" hidden></div>
+  <section id="overviewPanel" class="panel">
+   <div class="page-heading"><div><p class="eyebrow"><span class="tiny-line"></span> OPERATIONS / 01</p><h1>At a glance<span>.</span></h1><p class="subheading">Your MOVA collection and shopping activity — example figures for your client demo.</p></div><a class="outline-btn" href="index.html">OPEN THE SHOP ↗</a></div>
+   <div class="kpi-grid">
+    <article class="kpi-card"><div class="kpi-header"><span>TOTAL PRODUCTS</span><b>01 /</b></div><strong id="kpiProducts">—</strong><p>Items in this demo catalog</p><span class="kpi-glyph">▤</span></article>
+    <article class="kpi-card"><div class="kpi-header"><span>AVAILABLE UNITS</span><b>02 /</b></div><strong id="kpiStock">—</strong><p>Example inventory remaining</p><span class="kpi-glyph">◫</span></article>
+    <article class="kpi-card"><div class="kpi-header"><span>DEMO ORDERS</span><b>03 /</b></div><strong id="kpiOrders">—</strong><p>Fictional order records</p><span class="kpi-glyph">⌁</span></article>
+    <article class="kpi-card"><div class="kpi-header"><span>DEMO ORDER VALUE</span><b>04 /</b></div><strong class="value-money" id="kpiValue">—</strong><p>Illustrative KWD totals</p><span class="kpi-glyph">↗</span></article>
+   </div>
+   <div class="overview-grid"><article class="surface overview-feature"><div class="surface-head"><div><p class="eyebrow">COLLECTION BREAKDOWN</p><h2>Built for every move.</h2></div><button class="text-btn" data-open-tab="products">MANAGE PRODUCTS ↗</button></div><div id="categoryChart" class="category-chart"></div></article><article class="surface recent-orders"><div class="surface-head"><div><p class="eyebrow">ACTIVITY / LOCAL ONLY</p><h2>Recent demo orders.</h2></div><button class="text-btn" data-open-tab="orders">SEE ALL ↗</button></div><div id="overviewOrders"></div></article></div>
+   <div class="tip-strip"><b>✳ PRESENTATION TIP</b><span>Change a product's price or stock, then open the storefront in this same browser to show the result. Use checkout to create a fictional order that appears here.</span></div>
+  </section>
+  <section id="productsPanel" class="panel" hidden>
+   <div class="page-heading"><div><p class="eyebrow"><span class="tiny-line"></span> CATALOG / 02</p><h1>Product studio<span>.</span></h1><p class="subheading">Add, edit, hide and stock your demo products. Edits apply only in this browser.</p></div><button class="primary-btn" id="addProductBtn">+ ADD PRODUCT</button></div>
+   <div class="surface table-surface"><div class="surface-tools"><div class="search-box"><span aria-hidden="true">⌕</span><input id="productSearch" type="search" placeholder="Search products, type, SKU..." aria-label="Search products"></div><select id="productCategory" aria-label="Product category"><option value="all">ALL CATEGORIES</option><option value="men">MEN</option><option value="women">WOMEN</option><option value="unisex">UNISEX</option></select><button class="outline-btn small" id="exportProducts">EXPORT CSV ↓</button></div><div class="table-scroll"><table><thead><tr><th>PRODUCT</th><th>CATEGORY</th><th>PRICE</th><th>STOCK</th><th>VISIBLE</th><th>ACTION</th></tr></thead><tbody id="productsBody"></tbody></table></div><div class="table-footer"><span id="productCountLabel"></span><span>All data is locally stored for presentation only.</span></div></div>
+  </section>
+  <section id="ordersPanel" class="panel" hidden>
+   <div class="page-heading"><div><p class="eyebrow"><span class="tiny-line"></span> ORDERS / 03</p><h1>Order requests<span>.</span></h1><p class="subheading">Fictional sample orders and demo checkouts from this browser. No real customers or payments.</p></div><button class="outline-btn" id="exportOrders">EXPORT DEMO CSV ↓</button></div>
+   <div class="order-summary"><div><span>TOTAL DEMO ORDERS</span><strong id="orderTotal">0</strong></div><div><span>AWAITING ACTION</span><strong id="orderPending">0</strong></div><div><span>EXAMPLE REVENUE</span><strong id="orderRevenue">0.000 KWD</strong></div></div>
+   <div class="surface table-surface"><div class="surface-tools"><div class="search-box"><span aria-hidden="true">⌕</span><input id="orderSearch" type="search" placeholder="Search reference or product..." aria-label="Search orders"></div><select id="orderStatusFilter" aria-label="Filter orders"><option value="all">ALL STATUSES</option><option>pending</option><option>processing</option><option>shipped</option><option>delivered</option><option>cancelled</option></select></div><div class="table-scroll"><table><thead><tr><th>REFERENCE</th><th>CREATED</th><th>PRODUCTS</th><th>TOTAL</th><th>STATUS</th><th>DETAILS</th></tr></thead><tbody id="ordersBody"></tbody></table></div><div class="table-footer"><span id="orderCountLabel"></span><span>All references are fictional.</span></div></div>
+  </section>
+  <section id="settingsPanel" class="panel" hidden>
+   <div class="page-heading"><div><p class="eyebrow"><span class="tiny-line"></span> PREFERENCES / 04</p><h1>Demo settings<span>.</span></h1><p class="subheading">Control and back up this self-contained GitHub Pages demonstration.</p></div></div>
+   <div class="settings-grid"><article class="surface settings-card"><div class="settings-icon">↧</div><h2>Export browser demo</h2><p>Download a JSON snapshot of your locally edited products and fictional order records. This file does not update GitHub automatically.</p><button class="primary-btn" id="exportBackup">DOWNLOAD JSON BACKUP ↧</button></article>
+   <article class="surface settings-card"><div class="settings-icon">↥</div><h2>Import product catalog</h2><p>Restore catalog data from a previously exported MOVA JSON file. The file is loaded in this browser only; existing demo orders remain unchanged.</p><label class="file-btn" for="importFile">CHOOSE JSON FILE ↥</label><input id="importFile" type="file" accept=".json,application/json" hidden></article>
+   <article class="surface settings-card"><div class="settings-icon">↺</div><h2>Reset to sample data</h2><p>Restore the current published catalog (or 12 starter items), 3 fictional sample orders, and clear the cart and wishlist in this browser.</p><button class="danger-btn" id="resetDemo">RESET MY DEMO DATA</button></article>
+   <article class="surface settings-card"><div class="settings-icon">↗</div><h2>Publish catalog to GitHub</h2><p>Download a static catalog file with your product edits. Replace <code>catalog-published.js</code> in your GitHub repository with this file to show the updates to all visitors. No real orders or customer data are included.</p><button class="primary-btn" id="publishCatalog">DOWNLOAD PUBLISH FILE ↗</button></article>
+   <article class="surface settings-card limitation-card"><div class="settings-icon">!</div><h2>Important hosting limitation</h2><p>GitHub Pages serves static files. This publicly accessible admin preview cannot securely authenticate administrators, save a shared inventory, manage real customers, or accept payments.</p><p>For a live store, deploy the separate backend version to a secure web host with server-side authentication and database storage.</p></article></div>
+  </section>
+  <footer class="admin-footer"><span>© <span id="year"></span> MOVA / MOVEMENT EVERYDAY</span><span>URBAN ACTIVE · INTERACTIVE CLIENT DEMO, NOT LIVE COMMERCE</span></footer>
+ </main>
+</div>
+</div>
+<dialog id="productDialog" class="editor-dialog" aria-labelledby="editorTitle"><form id="productForm"><header class="editor-head"><div><p class="eyebrow">MOVA / PRODUCT STUDIO</p><h2 id="editorTitle">ADD A PRODUCT</h2></div><button type="button" class="icon-close" id="closeEditor" aria-label="Close editor">×</button></header><div class="editor-body">
+ <div class="form-grid">
+ <label class="full">PRODUCT NAME <input id="pName" required maxlength="100" placeholder="e.g. Pace Performance Tee"></label>
+ <label>PRODUCT ID / SKU <input id="pId" required pattern="[a-z0-9]+(-[a-z0-9]+)*" placeholder="pace-tee"></label>
+ <label>CATEGORY <select id="pCategory" required><option value="men">MEN</option><option value="women">WOMEN</option><option value="unisex">UNISEX</option></select></label>
+ <label>TYPE <input id="pType" required maxlength="40" placeholder="TOPS"></label>
+ <label>PRICE (KWD) <input id="pPrice" type="number" min="0" max="10000" step="0.001" required></label>
+ <label>STOCK <input id="pStock" type="number" min="0" max="100000" step="1" required></label>
+ <label>TAG <input id="pTag" maxlength="35" placeholder="NEW / BESTSELLER"></label>
+ <label class="full">SIZES (COMMA SEPARATED) <input id="pSizes" required placeholder="XS, S, M, L, XL"></label>
+ <label class="full">COLORS (ONE PER LINE, NAME | HEX) <textarea id="pColors" rows="3" required placeholder="Steel blue | #536879&#10;Stone | #D2D1CC"></textarea></label>
+ <label class="full">DESCRIPTION <textarea id="pDescription" maxlength="1200" rows="3"></textarea></label>
+ <label class="full">OPTIONAL PHOTO (JPEG, PNG, WEBP) <input id="pPhoto" type="file" accept="image/png,image/jpeg,image/webp"><small>Images are resized and stored locally in this browser. Uploading them here does not publish them for other visitors.</small></label>
+ <label class="check full"><input id="pActive" type="checkbox" checked> Show this product in the storefront</label>
+ </div></div><div class="editor-footer"><span id="editorError" role="alert"></span><button class="outline-btn" type="button" id="cancelEditor">CANCEL</button><button class="primary-btn" type="submit">SAVE PRODUCT ↗</button></div></form></dialog>
+<dialog id="orderDialog" class="editor-dialog order-dialog" aria-labelledby="orderDialogTitle"><header class="editor-head"><div><p class="eyebrow">MOVA / DEMO ORDER</p><h2 id="orderDialogTitle">Order detail</h2></div><button class="icon-close" id="closeOrder" aria-label="Close order details">×</button></header><div id="orderDialogBody" class="editor-body"></div></dialog>
+</body>
+</html>
